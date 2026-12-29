@@ -1,0 +1,21 @@
+name: AegisSeal CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run smoke checks
+        run: |
+          chmod +x run_demo.sh
+          ./run_demo.sh
+          if [ -f test_lia_guards.py ]; then python3 -m unittest test_lia_guards.py; fi

@@ -1,0 +1,12 @@
+version: "1.0"
+mode: "fail-closed"
+rules:
+  - id: "CFG-001"
+    description: "Manifest SHA-256 must match sealed baseline"
+    required: true
+  - id: "NET-002"
+    description: "No unexpected listening TCP ports"
+    allow_ports: [22, 443]
+  - id: "GOV-003"
+    description: "Waiver TTL must not be expired"
+    enforce_ttl: true

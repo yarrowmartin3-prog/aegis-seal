@@ -1,0 +1,9 @@
+*.pem
+*.key
+*.hex
+*.tsq
+*.tsr
+*.bak
+__pycache__/
+.env
+/tmp/
