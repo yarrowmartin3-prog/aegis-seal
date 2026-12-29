@@ -1,3 +1,5 @@
+[![AegisSeal CI](https://github.com/yarrowmartin3-prog/aegis-seal/actions/workflows/ci.yml/badge.svg)](https://github.com/yarrowmartin3-prog/aegis-seal/actions/workflows/ci.yml)
+
 # AegisSeal — Lightweight Integrity & Governance Auditor
 
 **AegisSeal** is a transparent, offline-first audit and governance framework designed to inspect Linux/Windows baselines in read-only mode, detect configuration drift, and seal audit evidence using Ed25519 signatures and SHA-256 manifests (`fail-closed`).
